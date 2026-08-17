@@ -1,6 +1,5 @@
 require('dotenv').config();
 const mongoose = require('mongoose')
-const mongoURI = "mongodb://127.0.0.1:27017/IMS";
 
 const connectToMongo = async () => {
   try {
@@ -11,4 +10,5 @@ const connectToMongo = async () => {
     console.log(error);
   }
 };
+
 module.exports = connectToMongo;
